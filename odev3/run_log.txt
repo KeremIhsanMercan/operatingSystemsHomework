@@ -1,0 +1,17 @@
+Filesystem created successfully in disk.img
+Directory /docs created successfully
+Directory /docs/projects created successfully
+File /docs/todo.txt created successfully
+Successfully wrote 21 bytes to /docs/todo.txt
+Successfully read 21 bytes from /docs/todo.txt
+buy milk and fix bugs
+Contents of directory /docs:
+projects/
+todo.txt
+File /docs/todo.txt deleted successfully
+Contents of directory /docs:
+projects/
+Directory /docs/projects removed successfully
+Contents of directory /docs:
+Directory /docs removed successfully
+Contents of directory /:

@@ -1,0 +1,13 @@
+mkfs
+mkdir_fs /docs
+mkdir_fs /docs/projects
+create_fs /docs/todo.txt
+write_fs /docs/todo.txt buy milk and fix bugs
+read_fs /docs/todo.txt
+ls_fs /docs
+delete_fs /docs/todo.txt
+ls_fs /docs
+rmdir_fs /docs/projects
+ls_fs /docs
+rmdir_fs /docs
+ls_fs /

@@ -1,0 +1,13 @@
+Unknown or invalid command/arguments. (mkfs - argc: 2)
+Directory /docs created successfully
+Error: Parent directory /docs not found
+Error: Parent directory not found
+Error: Invalid file path
+Error: invalid file path
+Contents of directory /docs:
+Error: Parent directory not found
+Contents of directory /docs:
+Error: Parent directory /docs not found
+Contents of directory /docs:
+Directory /docs removed successfully
+Error: Directory / not found

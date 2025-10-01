@@ -1,0 +1,17 @@
+[2025-03-19 14:56:54] [INFO] Forking new process for jobA
+[2025-03-19 14:56:54] [INFO] Executing jobA (PID: 3188) using exec
+[2025-03-19 14:56:57] [INFO] jobA ran for 3 seconds. Time slice expired - Sending SIGSTOP
+[2025-03-19 14:56:57] [INFO] Forking new process for jobB
+[2025-03-19 14:56:57] [INFO] Executing jobB (PID: 3222) using exec
+[2025-03-19 14:57:00] [INFO] jobB ran for 3 seconds. Time slice expired - Sending SIGSTOP
+[2025-03-19 14:57:00] [INFO] Resuming jobA (PID: 3188) - SIGCONT
+[2025-03-19 14:57:03] [INFO] jobA completed execution. Terminating (PID: 3188)
+[2025-03-19 14:57:03] [INFO] Forking new process for jobC
+[2025-03-19 14:57:03] [INFO] Executing jobC (PID: 3256) using exec
+[2025-03-19 14:57:06] [INFO] jobC ran for 3 seconds. Time slice expired - Sending SIGSTOP
+[2025-03-19 14:57:06] [INFO] Resuming jobB (PID: 3222) - SIGCONT
+[2025-03-19 14:57:09] [INFO] jobB ran for 3 seconds. Time slice expired - Sending SIGSTOP
+[2025-03-19 14:57:09] [INFO] Resuming jobC (PID: 3256) - SIGCONT
+[2025-03-19 14:57:10] [INFO] jobC completed execution. Terminating (PID: 3256)
+[2025-03-19 14:57:10] [INFO] Resuming jobB (PID: 3222) - SIGCONT
+[2025-03-19 14:57:13] [INFO] jobB completed execution. Terminating (PID: 3222)

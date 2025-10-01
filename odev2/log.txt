@@ -1,0 +1,22 @@
+[09:09:09] Initial Stock: [product 0: 5, product 1: 5, product 2: 5]
+[09:09:09] Customer 1 tried to add product 1 (qty 1) to cart | Stock: [product 0: 5, product 1: 4, product 2: 5]	// succeed
+[09:09:09] Customer 1 attempted to purchase product 1 (qty 1) | Stock: [product 0: 3, product 1: 4, product 2: 5]
+[09:09:09] Customer 1 tried to add product 0 (qty 2) to cart | Stock: [product 0: 3, product 1: 4, product 2: 5]	// succeed
+[09:09:09] Customer 1 attempted to purchase product 0 (qty 2) | Stock: [product 0: 3, product 1: 4, product 2: 5]
+[09:09:09] Customer 2 tried to add product 0 (qty 1) to cart | Stock: [product 0: 2, product 1: 4, product 2: 5]	// succeed
+[09:09:09] Customer 2 attempted to purchase product 0 (qty 1) | Stock: [product 0: 2, product 1: 4, product 2: 5]
+[09:09:09] Customer 2 couldn't purchase product 0 (qty 1) and had to wait! (maximum number of concurrent payments reached!)
+[09:09:19] Customer 3 tried to add product 0 (qty 3) but only 2 were available | Stock: [product 0: 2, product 1: 4, product 2: 5]	// failed
+[09:09:19] Customer 4 tried to add product 0 (qty 1) to cart | Stock: [product 0: 1, product 1: 4, product 2: 5]	// succeed
+[09:09:19] Customer 4 attempted to purchase product 0 (qty 1) | Stock: [product 0: 1, product 1: 4, product 2: 5]
+[09:09:19] Customer 4 couldn't purchase product 0 (qty 1) and had to wait! (maximum number of concurrent payments reached!)
+[09:09:19] Customer 2 could not purchase product 0 (qty 1) in time. Timeout is expired!!! Product 0 (qty 1) returned to stock! | Stock: [product 0: 2, product 1: 4, product 2: 5]
+[09:09:19] Customer 3 retry attempt failed - product already reserved (or purchased) by another customer | Stock: [product 0: 2, product 1: 4, product 2: 5]	// no more retry for this thread
+[09:09:20] Customer 1 purchased product 1 (qty 1) | Stock: [product 0: 2, product 1: 4, product 2: 5]
+[09:09:20] Customer 1 purchased product 0 (qty 2) | Stock: [product 0: 2, product 1: 4, product 2: 5]
+[09:09:20] Customer 4 (automatically) retried to purchase product 0 (qty 1) | Stock: [product 0: 2, product 1: 4, product 2: 5]	 //(checked for available cashier slot before timeout expired.)
+[09:09:29] Customer 5 tried to add product 2 (qty 2) to cart | Stock: [product 0: 2, product 1: 4, product 2: 3]	// succeed
+[09:09:29] Customer 5 attempted to purchase product 2 (qty 2) | Stock: [product 0: 2, product 1: 4, product 2: 3]
+[09:09:31] Customer 4 purchased product 0 (qty 1) | Stock: [product 0: 2, product 1: 4, product 2: 3]
+[09:09:40] Customer 5 purchased product 2 (qty 2) | Stock: [product 0: 2, product 1: 4, product 2: 3]
+[09:09:40] All requests processed.
